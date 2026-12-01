@@ -34,10 +34,10 @@ A branded house: one masterbrand, a few plain product names, and one color syste
 | Product | Short name | What it is | Line it speaks |
 | --- | --- | --- | --- |
 | The IDEA | — | The masterbrand | اعلگها / Switch on. |
-| The IDEA Store | Store | Music, games, books, films, gear, board games, comics, trading cards and digital codes, from The IDEA and approved shops. Buy, make an offer, bid in auctions, rent single items, send as a gift, get offers from shops for your own items. | Everything worth having, at your door. |
+| The IDEA Store | Store | Music, games, books, films, gear, board games, comics, trading cards and digital codes, from The IDEA and approved shops. Buy, make an offer, bid in auctions, send as a gift; products in a Plus category can also go in your Plus queue. | Everything worth having, at your door. |
 | The IDEA Plus | Plus | Monthly plans to rent games, books, films and board games with home swaps: Glow, Shine and Blaze, each also as a Duo for two. Plus perks reach across The IDEA. | Play it. Read it. Swap it. |
-| The IDEA Club | Club | The free side: Join (events, opportunities, surveys), Read (news, stories, guides), Yours, and the Telegram group. | Find your people. |
-| The IDEA Pass | Pass | Who you are at The IDEA: the card, Orders, Bulbs, Saved, Settings. | One Pass for all of it. |
+| The IDEA Club | Club | The free side: events, opportunities, travel, surveys and Read (news, stories, guides), then the Telegram rooms. | Find your people. |
+| The IDEA Pass | Pass | Who you are at The IDEA: the card, Today, the Library (At home, Queue, History, Saved, Lists, Tickets, Applications, Codes), Family, Bulbs and Settings. | One Pass for all of it. |
 | — | Partners | For shops, suppliers and organizations: selling, perks, Team, supply, developers (partners.theideaiq.com). | Grow with The IDEA. |
 | — | Droid | Our Telegram bot (@theideaiq_bot) | هلو! |
 | — | Staff | The IDEA's team app, with The IDEA Design (staff.theideaiq.com), internal only. | — |
@@ -52,7 +52,7 @@ A branded house: one masterbrand, a few plain product names, and one color syste
 - **Someone's own:** use the short name with a possessive: your Pass, my Plus, his Pass, your Saved list. Never "your The IDEA Pass".
 - **The product itself:** when you talk about the product rather than someone's own, use its full name outside our surfaces ("The IDEA Plus lets you rent games…") and "the" + short name inside them ("the Club has three parts").
 - **People:** people on Plus are Plus members. Never "account", "membership" or "users" in customer copy.
-- **A new name must earn it:** customers join it, pay for it or visit it on its own, and it will exist in two years. Everything else is a plain word: Saved, Lists, Queue, Cart, Orders, Help, Make an offer, Auctions, Get offers, Events, Opportunities, Surveys.
+- **A new name must earn it:** customers join it, pay for it or visit it on its own, and it will exist in two years. Everything else is a plain word: Saved, Lists, Queue, Cart, Orders, Help, Make an offer, Auctions, Events, Opportunities, Surveys.
 - **Retired names, never used again:** Megastore, Suite, Spark, Business, The IDEA Post, Discover, Academy, Launcher, Journal, The IDEA Space, Sell to us, boxes, the souq price, The IDEA Partners, The IDEA Droid.
 
 **Arabic names** (the owner's amendment of 30 October 2026)
@@ -82,11 +82,13 @@ Arabic copy uses the official Arabic names, never the English names in Latin let
 | --- | --- | --- |
 | Every social platform (Instagram, TikTok, Snapchat, YouTube, Facebook, LinkedIn, X, Threads) | The IDEA • ايديا | @theideaiq |
 | Telegram channel (announcements) | The IDEA • ايديا | @theideaiq |
-| Telegram topics group | The IDEA Club • النادي | @theideaiq_club |
+| Telegram topics group | The IDEA Club • نادي ايديا | @theideaiq_club |
 | Telegram bot | Droid • الدرويد | @theideaiq_bot |
-| Staff group (private) | Staff | — |
+| Staff group (private) | Staff • الستاف | — |
 
 One handle per platform, never one per product: Store, Plus and Club are content series inside @theideaiq. Handles are lowercase in print. If @theideaiq is taken somewhere, use theidea.iq, then theidea_iq.
+
+**Profiles:** the avatar is `avatar-the-idea.svg`; bios open with "اعلگها · Switch on."; theideaiq.com is always the first link; contact is hi@theideaiq.com; no street address is shown (we deliver, there is no shop to visit). Telegram topics use the plain colored topic icons, not emoji.
 
 ## 3. Voice and copy
 
