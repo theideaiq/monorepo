@@ -33,6 +33,7 @@
     "typecheck": "turbo typecheck"
   },
   "overrides": {
+    "cross-spawn": "^7.1.0",
     "dompurify": "^3.4.17",
     "launch-editor": "^2.14.2",
     "parse5": "^7.2.1",
